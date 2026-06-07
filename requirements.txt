@@ -1,0 +1,4 @@
+DGL Version: 2.4.0+cu121 # dgl reference: https://www.dgl.ai/pages/start.html
+PyTorch  2.1.0
+Python  3.10(ubuntu22.04)
+CUDA  12.1

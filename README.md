@@ -45,7 +45,7 @@ GEGL is released under the Apache 2.0 license. - see the [LICENSE](./LICENSE) fi
 
 ```bibtex
 @inproceedings{ Wang2026-GEGL,
-  title       = {GEGL: A Generative–Explainable Graph Learning Framework for Trustworthy Pulmonary Nodule Prediction},
+  title       = {GEGL: A Generative–Explainable Graph Learning Framework for Patient-Level Pathological Classification in Patients With Pulmonary Nodules},
   author      = {... },
   journal   = {...},
 }

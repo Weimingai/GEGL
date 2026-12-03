@@ -1,6 +1,6 @@
 # GEGL
 
-This repository is an official implementation of the paper "GEGL: A Generative–Explainable Graph Learning Framework for Trustworthy Pulmonary Nodule Prediction". (has been submitted to Journal)
+This repository is an official implementation of the paper "GEGL: A Generative–Explainable Graph Learning Framework for Patient-Level Pathological Classification in Patients With Pulmonary Nodules". (has been submitted to Journal)
 
 
 ## Introduction
@@ -47,6 +47,6 @@ GEGL is released under the Apache 2.0 license. - see the [LICENSE](./LICENSE) fi
 @inproceedings{ Wang2026-GEGL,
   title       = {GEGL: A Generative–Explainable Graph Learning Framework for Trustworthy Pulmonary Nodule Prediction},
   author      = {... },
-  journal   = {IPM},
+  journal   = {...},
 }
 ```
